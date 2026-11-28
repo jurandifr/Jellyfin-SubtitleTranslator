@@ -1,0 +1,79 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Jellyfin.Plugin.SubtitleTranslator</name>
+    </assembly>
+    <members>
+        <member name="T:Jellyfin.Plugin.SubtitleTranslator.Configuration.PluginConfiguration">
+            <summary>
+            Settings for the subtitle translator.
+            </summary>
+        </member>
+        <member name="P:Jellyfin.Plugin.SubtitleTranslator.Configuration.PluginConfiguration.LmStudioBaseUrl">
+            <summary>
+            Gets or sets the OpenAI-compatible base URL of the local model server.
+            </summary>
+        </member>
+        <member name="P:Jellyfin.Plugin.SubtitleTranslator.Configuration.PluginConfiguration.Model">
+            <summary>
+            Gets or sets the optional model identifier. If empty, the first loaded model is used.
+            </summary>
+        </member>
+        <member name="P:Jellyfin.Plugin.SubtitleTranslator.Configuration.PluginConfiguration.ApiKey">
+            <summary>
+            Gets or sets the optional API key.
+            </summary>
+        </member>
+        <member name="P:Jellyfin.Plugin.SubtitleTranslator.Configuration.PluginConfiguration.DefaultTargetLanguage">
+            <summary>
+            Gets or sets the default target language.
+            </summary>
+        </member>
+        <member name="T:Jellyfin.Plugin.SubtitleTranslator.Plugin">
+            <summary>
+            Jellyfin subtitle translation plugin.
+            </summary>
+        </member>
+        <member name="M:Jellyfin.Plugin.SubtitleTranslator.Plugin.#ctor(MediaBrowser.Common.Configuration.IApplicationPaths,MediaBrowser.Model.Serialization.IXmlSerializer)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Jellyfin.Plugin.SubtitleTranslator.Plugin"/> class.
+            </summary>
+        </member>
+        <member name="P:Jellyfin.Plugin.SubtitleTranslator.Plugin.Instance">
+            <summary>
+            Gets the current plugin instance.
+            </summary>
+        </member>
+        <member name="P:Jellyfin.Plugin.SubtitleTranslator.Plugin.Name">
+            <inheritdoc />
+        </member>
+        <member name="P:Jellyfin.Plugin.SubtitleTranslator.Plugin.Id">
+            <inheritdoc />
+        </member>
+        <member name="M:Jellyfin.Plugin.SubtitleTranslator.Plugin.GetPages">
+            <inheritdoc />
+        </member>
+        <member name="T:Jellyfin.Plugin.SubtitleTranslator.SubtitleTranslatorProvider">
+            <summary>
+            Offers translated versions of local SRT files and text-based embedded subtitles.
+            </summary>
+        </member>
+        <member name="M:Jellyfin.Plugin.SubtitleTranslator.SubtitleTranslatorProvider.#ctor(MediaBrowser.Controller.MediaEncoding.IMediaEncoder)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Jellyfin.Plugin.SubtitleTranslator.SubtitleTranslatorProvider"/> class.
+            </summary>
+        </member>
+        <member name="P:Jellyfin.Plugin.SubtitleTranslator.SubtitleTranslatorProvider.Name">
+            <inheritdoc />
+        </member>
+        <member name="P:Jellyfin.Plugin.SubtitleTranslator.SubtitleTranslatorProvider.SupportedMediaTypes">
+            <inheritdoc />
+        </member>
+        <member name="M:Jellyfin.Plugin.SubtitleTranslator.SubtitleTranslatorProvider.Search(MediaBrowser.Controller.Subtitles.SubtitleSearchRequest,System.Threading.CancellationToken)">
+            <inheritdoc />
+        </member>
+        <member name="M:Jellyfin.Plugin.SubtitleTranslator.SubtitleTranslatorProvider.GetSubtitles(System.String,System.Threading.CancellationToken)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>

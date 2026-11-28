@@ -1,0 +1,14 @@
+D:\Dev\Projeto1\Jellyfin.Plugin.SubtitleTranslator\bin\Release\net8.0\Jellyfin.Plugin.SubtitleTranslator.deps.json
+D:\Dev\Projeto1\Jellyfin.Plugin.SubtitleTranslator\bin\Release\net8.0\Jellyfin.Plugin.SubtitleTranslator.dll
+D:\Dev\Projeto1\Jellyfin.Plugin.SubtitleTranslator\bin\Release\net8.0\Jellyfin.Plugin.SubtitleTranslator.pdb
+D:\Dev\Projeto1\Jellyfin.Plugin.SubtitleTranslator\bin\Release\net8.0\Jellyfin.Plugin.SubtitleTranslator.xml
+D:\Dev\Projeto1\Jellyfin.Plugin.SubtitleTranslator\obj\Release\net8.0\Jellyfin.Plugin.SubtitleTranslator.csproj.AssemblyReference.cache
+D:\Dev\Projeto1\Jellyfin.Plugin.SubtitleTranslator\obj\Release\net8.0\Jellyfin.Plugin.SubtitleTranslator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dev\Projeto1\Jellyfin.Plugin.SubtitleTranslator\obj\Release\net8.0\Jellyfin.Plugin.SubtitleTranslator.AssemblyInfoInputs.cache
+D:\Dev\Projeto1\Jellyfin.Plugin.SubtitleTranslator\obj\Release\net8.0\Jellyfin.Plugin.SubtitleTranslator.AssemblyInfo.cs
+D:\Dev\Projeto1\Jellyfin.Plugin.SubtitleTranslator\obj\Release\net8.0\Jellyfin.Plugin.SubtitleTranslator.csproj.CoreCompileInputs.cache
+D:\Dev\Projeto1\Jellyfin.Plugin.SubtitleTranslator\obj\Release\net8.0\Jellyfin.Plugin.SubtitleTranslator.dll
+D:\Dev\Projeto1\Jellyfin.Plugin.SubtitleTranslator\obj\Release\net8.0\refint\Jellyfin.Plugin.SubtitleTranslator.dll
+D:\Dev\Projeto1\Jellyfin.Plugin.SubtitleTranslator\obj\Release\net8.0\Jellyfin.Plugin.SubtitleTranslator.xml
+D:\Dev\Projeto1\Jellyfin.Plugin.SubtitleTranslator\obj\Release\net8.0\Jellyfin.Plugin.SubtitleTranslator.pdb
+D:\Dev\Projeto1\Jellyfin.Plugin.SubtitleTranslator\obj\Release\net8.0\ref\Jellyfin.Plugin.SubtitleTranslator.dll
