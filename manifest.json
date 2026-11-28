@@ -6,6 +6,15 @@
     "overview": "Traduza legendas com um modelo local no LM Studio. Criado por @jurandifr.",
     "owner": "jurandifr",
     "category": "General",
-    "versions": []
+    "versions": [
+      {
+        "version": "0.1",
+        "changelog": "Release 0.1",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/jurandifr/Jellyfin-SubtitleTranslator/releases/download/v0.1/Jellyfin.Plugin.SubtitleTranslator_0.1.zip",
+        "checksum": "4cc466207891d09a7c1f0e324690512e",
+        "timestamp": "2026-11-28T22:21:32Z"
+      }
+    ]
   }
 ]
