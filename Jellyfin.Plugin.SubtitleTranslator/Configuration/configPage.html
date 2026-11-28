@@ -26,7 +26,7 @@
                     <div class="inputContainer">
                         <label class="inputLabel inputLabelUnfocused" for="DefaultTargetLanguage">Idioma padrão</label>
                         <input id="DefaultTargetLanguage" name="DefaultTargetLanguage" type="text" is="emby-input" required />
-                        <div class="fieldDescription">Código ISO, como pt, en ou es. A busca do Jellyfin pode solicitar outro idioma.</div>
+                        <div class="fieldDescription">Código ISO, como pt, pt-BR (ou pt_BR), en ou es. pt-BR e pt_BR são normalizados para pt-BR.</div>
                     </div>
                     <div>
                         <button is="emby-button" type="submit" class="raised button-submit block emby-button">
@@ -34,6 +34,7 @@
                         </button>
                     </div>
                 </form>
+                <p>Criado por <a href="https://github.com/jurandifr" target="_blank" rel="noopener noreferrer">@jurandifr</a> · <a href="https://www.linkedin.com/in/jurandifr/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
             </div>
         </div>
         <script type="text/javascript">

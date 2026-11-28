@@ -2,6 +2,8 @@
 
 Plugin para Jellyfin Server 10.10.x que oferece traduções de legendas SRT externas e de faixas de texto embutidas no vídeo. A tradução usa um modelo servido por uma API compatível com OpenAI, como o LM Studio.
 
+Criado por [@jurandifr](https://github.com/jurandifr) · [LinkedIn](https://www.linkedin.com/in/jurandifr/).
+
 ## Instalação pelo repositório do Jellyfin
 
 O repositório inclui um `manifest.json` no formato usado pelo catálogo de plugins do Jellyfin. Depois de publicar este projeto em um repositório GitHub e criar a primeira release com uma tag `v*` (por exemplo, `v0.1.0`), a automação:
@@ -12,16 +14,16 @@ O repositório inclui um `manifest.json` no formato usado pelo catálogo de plug
 
 No Jellyfin, abra **Painel > Plugins > Repositórios**, adicione a URL raw do arquivo `manifest.json` deste repositório e instale **Tradutor de legendas** pelo catálogo. A URL terá o formato:
 
-`https://raw.githubusercontent.com/USUARIO/REPOSITORIO/main/manifest.json`
+`https://raw.githubusercontent.com/jurandifr/Jellyfin-SubtitleTranslator/main/manifest.json`
 
-Troque `USUARIO/REPOSITORIO` pelos dados do repositório publicado e `main` pelo nome da branch padrão, se necessário. O workspace atual ainda não está associado a um repositório GitHub, então não existe uma URL pública de instalação até a publicação.
+O repositório GitHub precisa estar público para que o Jellyfin consiga buscar o manifesto raw. Após publicar uma release com uma tag `v*`, o feed será atualizado com o pacote e checksum instaláveis. A URL acima já corresponde ao remoto configurado neste projeto.
 
 ## Configuração do LM Studio
 
 1. No LM Studio, carregue um modelo com capacidade de instruções e inicie o servidor local com a API compatível com OpenAI.
 2. No Jellyfin, abra **Painel > Plugins > Tradutor de legendas**.
 3. Informe a URL base acessível pelo processo do servidor Jellyfin, geralmente `http://localhost:1234/v1`. O campo de modelo pode ficar vazio para usar o primeiro modelo carregado; também é possível informar um identificador manualmente.
-4. Configure o idioma padrão, por exemplo `pt`.
+4. Configure o idioma padrão como `pt` (português genérico) ou `pt-BR`/`pt_BR` (português do Brasil). `pt_BR` é normalizado para `pt-BR` antes de enviar o pedido ao LM Studio.
 
 O texto das legendas é enviado ao LM Studio quando a legenda traduzida é selecionada. Se Jellyfin estiver em outra máquina ou em um contêiner, `localhost` aponta para o próprio ambiente do Jellyfin: configure o LM Studio para aceitar conexões de rede e use um endereço alcançável pelo servidor/contêiner. Verifique também o firewall.
 

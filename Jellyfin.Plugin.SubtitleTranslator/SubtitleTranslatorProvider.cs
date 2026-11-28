@@ -56,12 +56,19 @@ public sealed class SubtitleTranslatorProvider : ISubtitleProvider
             return [];
         }
 
+        var configuredLanguage = NormalizeLanguage(
+            Plugin.Instance?.Configuration.DefaultTargetLanguage ?? "pt-BR");
         var requestedLanguage = !string.IsNullOrWhiteSpace(request.Language)
             ? request.Language
-            : !string.IsNullOrWhiteSpace(request.TwoLetterISOLanguageName)
-                ? request.TwoLetterISOLanguageName
-                : Plugin.Instance?.Configuration.DefaultTargetLanguage ?? "pt";
-        var targetLanguage = NormalizeLanguage(requestedLanguage);
+            : request.TwoLetterISOLanguageName;
+        var targetLanguage = string.IsNullOrWhiteSpace(requestedLanguage)
+            ? configuredLanguage
+            : NormalizeLanguage(requestedLanguage);
+        if (!targetLanguage.Contains('-')
+            && configuredLanguage.StartsWith(targetLanguage + "-", StringComparison.OrdinalIgnoreCase))
+        {
+            targetLanguage = configuredLanguage;
+        }
         var candidates = new List<SubtitleSource>();
         var directory = Path.GetDirectoryName(request.MediaPath);
         var videoName = Path.GetFileNameWithoutExtension(request.MediaPath);
@@ -431,14 +438,14 @@ public sealed class SubtitleTranslatorProvider : ISubtitleProvider
         var normalized = language.Trim().Replace('_', '-');
         try
         {
-            return CultureInfo.GetCultureInfo(normalized).TwoLetterISOLanguageName;
+            return CultureInfo.GetCultureInfo(normalized).Name;
         }
         catch (CultureNotFoundException)
         {
             var culture = CultureInfo.GetCultures(CultureTypes.AllCultures)
                 .FirstOrDefault(candidate =>
                     candidate.ThreeLetterISOLanguageName.Equals(normalized, StringComparison.OrdinalIgnoreCase));
-            return culture?.TwoLetterISOLanguageName
+            return culture?.Name
                 ?? throw new CultureNotFoundException($"Código de idioma inválido: {language}");
         }
     }

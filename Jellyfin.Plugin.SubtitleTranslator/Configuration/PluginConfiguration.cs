@@ -25,5 +25,5 @@ public class PluginConfiguration : BasePluginConfiguration
     /// <summary>
     /// Gets or sets the default target language.
     /// </summary>
-    public string DefaultTargetLanguage { get; set; } = "pt";
+    public string DefaultTargetLanguage { get; set; } = "pt-BR";
 }

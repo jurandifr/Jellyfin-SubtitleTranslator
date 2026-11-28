@@ -8,7 +8,8 @@ PLUGIN_GUID = "5c09f8ac-a8e3-48be-8f5a-1b61d83de7db"
 PLUGIN_NAME = "Tradutor de legendas"
 PLUGIN_DESCRIPTION = (
     "Traduz legendas SRT externas e faixas de texto embutidas usando um servidor "
-    "local compatível com a API OpenAI, como o LM Studio."
+    "local compatível com a API OpenAI, como o LM Studio. Criado por @jurandifr "
+    "(https://www.linkedin.com/in/jurandifr/)."
 )
 
 
